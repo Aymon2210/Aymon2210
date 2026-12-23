@@ -4,9 +4,9 @@
 
 Tokyo, Japan | Applied technology, business analytics and systems engineering
 
-I enjoy connecting business problems with practical technology. Working in fast-paced restaurant operations has taught me how to coordinate teams, respond to disruptions and make decisions under pressure. At university, I study digital business, data analytics and marketing modeling, and apply what I learn through software projects.
+I enjoy connecting business problems with practical technology. My experience in restaurant operations has shaped my interest in reliable systems, efficient workflows and data-driven decision-making. At university, I study digital business, data analytics and marketing modeling, and apply these disciplines through software projects.
 
-My primary technical interests are IT infrastructure, systems reliability and automation. I also explore data-driven decision-making, AI applications, product development and business process improvement. I am particularly interested in building useful tools, evaluating their performance and improving them through testing.
+My main technical focus is systems engineering and automation, complemented by interests in applied AI, software development, analytics and business innovation.
 
 ## Selected projects
 
@@ -24,27 +24,17 @@ Co-developed with [Shara Fahmida Islam](https://github.com/SaraFahmida) through 
 | [**Haul-E**](https://github.com/SaraFahmida/haul-e) | Meal planning and kitchen inventory, deterministic grocery calculations, retrieval-augmented generation and source-based nutrition estimates. React, TypeScript, Express and Gemini. | [Browser demo](https://haul-e-shara.convivialfoxglove2.chatgpt.site) |
 | [**Interview Universe / AI CV Tailor**](https://github.com/SaraFahmida/interview-universe) | Résumé extraction, role-requirement analysis, CV tailoring, mock interviews and structured practice feedback. Python, Streamlit and OpenRouter. | [Browser demo](https://interview-universe-shara.convivialfoxglove2.chatgpt.site) |
 
-## Skills and areas of interest
+## Technical and business knowledge
 
-| Area | Coursework and project experience |
+| Area | Skills and knowledge |
 | --- | --- |
-| Systems engineering | Networking fundamentals (TCP/IP, DNS, HTTP), monitoring, incident triage, Linux and container fundamentals |
-| Software and automation | Python, Git, GitHub Actions, automated testing, REST API integration and constraint optimization |
-| Data analytics | Python and R, statistics, data analysis, demand forecasting and marketing modeling |
-| Applied AI | Retrieval-augmented generation, structured outputs, validation and AI-assisted workflow automation |
+| Systems and networking | TCP/IP, DNS, HTTP, service monitoring, network troubleshooting and incident triage |
+| Software and automation | Python, Git, GitHub Actions, REST API integration, automated testing and constraint optimization; familiarity with Bash and PowerShell scripting concepts |
+| IT platforms | Foundational knowledge of Linux, Windows and macOS, cloud computing (including Azure), endpoint management, identity and access management, VDI and containers |
+| Analytics | Python and R, statistics, data analysis, demand forecasting and marketing modeling |
+| Applied AI | Retrieval-augmented generation, structured outputs, validation and workflow automation |
 | Digital business | Business process improvement, digital innovation, marketing analytics and operational decision-making |
 | Collaboration | Multicultural teamwork, workplace coordination and communication in Japanese and English |
-
-## Currently developing
-
-I am extending my foundation in systems engineering through hands-on learning in:
-
-- Linux administration and Bash / PowerShell scripting
-- Cloud infrastructure, including Microsoft Azure
-- Windows and macOS endpoint management, identity and access management, and virtual desktop infrastructure
-- Network troubleshooting, container workflows, security fundamentals and repeatable deployments
-
-These are active learning goals, not claims of professional cloud or infrastructure experience.
 
 ## Development approach
 
@@ -52,4 +42,4 @@ Projects use fictional or public data, documented assumptions and reproducible t
 
 ## 日本語
 
-東京国際大学デジタルビジネス・イノベーション専攻（2027年8月卒業予定）。ITインフラ、システム運用、業務自動化を中心に、データ分析、AI活用、マーケティング分析にも関心があります。飲食店での現場運営や多国籍チームでの協働経験を生かし、ビジネスの課題を技術で解決することに取り組んでいます。現在はクラウド、ネットワーク、スクリプトによる自動化の知識を深めています。
+東京国際大学デジタルビジネス・イノベーション専攻（2027年8月卒業予定）。システム運用、業務自動化、ネットワークやクラウドの基礎知識を持ち、データ分析、AI活用、マーケティング分析にも関心があります。飲食店での現場運営や多国籍チームでの協働経験を生かし、ビジネスの課題を技術で解決することに取り組んでいます。
