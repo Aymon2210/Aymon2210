@@ -8,12 +8,17 @@ I enjoy connecting business problems with practical technology. My experience in
 
 My main technical focus is systems engineering and automation, complemented by interests in applied AI, software development, analytics and business innovation.
 
-## Selected projects
+## Featured project — ShiftFlow
+
+[**Launch ShiftFlow live demo**](https://aymon2210.github.io/shiftflow/) · [Source code](https://github.com/Aymon2210/shiftflow) · [Benchmark evidence](https://github.com/Aymon2210/shiftflow/tree/main/evidence)
+
+A workforce scheduling and floor-positioning system inspired by practical restaurant operations. The application turns forecast demand, crew qualifications, attendance and break constraints into manager-reviewed allocation proposals. Simulate a rush or an absence, compare proposals, pin eligible crew and publish a plan to the station display. The full local application uses Python, SciPy/HiGHS and a local HTTP API; the public demo independently solves the bounded allocation model in the browser. No login or paid API required.
+
+## Other selected projects
 
 | Project | Problem and implementation | Evidence |
 | --- | --- | --- |
 | [**InfraWatch**](https://github.com/Aymon2210/infra-watch) | Workplace IT incident monitoring using HTTP/TCP probes, SQLite, latency and availability analysis, and fault-injection drills. | [Interactive simulation](https://aymon2210.github.io/infra-watch/) · [CI](https://github.com/Aymon2210/infra-watch/actions) |
-| [**ShiftFlow**](https://github.com/Aymon2210/shiftflow) | Workforce scheduling and station allocation under demand, skills, breaks and absence constraints. Python, SciPy/HiGHS, forecasting and a local HTTP service. | [Automated tests and CI](https://github.com/Aymon2210/shiftflow/actions) · [Benchmark outputs](https://github.com/Aymon2210/shiftflow/tree/main/evidence) |
 
 ## University team projects
 
