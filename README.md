@@ -4,8 +4,8 @@
 
 Tokyo International University | Digital Business & Innovation | Expected graduation: August 2027
 
-### 🚇 [Explore my interactive portfolio — The Personal Network](https://aymon2210.github.io/first-websit/)
-A Tokyo railway-inspired map of my projects, background and technical interests.
+### 🌃 [Explore Tokyo After Hours — my interactive portfolio](https://aymon2210.github.io/first-websit/)
+Walk through neon-lit Tokyo districts to see four project demonstrations, my academic background and practical experience. [Recruiter project directory](https://aymon2210.github.io/first-websit/#projects)
 
 I’m interested in the technology that keeps everyday operations moving. Coordinating busy restaurant shifts made me appreciate how staffing, information flow and system reliability affect an entire team. My projects explore practical ways to connect those operational problems with software, data and automation.
 
@@ -30,13 +30,13 @@ A workplace IT monitoring prototype exploring HTTP/TCP service availability, lat
 ## University team projects
 
 ### Haul-E · Inventory and meal planning
-**[Open the browser demo](https://haul-e-shara.convivialfoxglove2.chatgpt.site)**  
+**[Team demo (access may be required)](https://haul-e-shara.convivialfoxglove2.chatgpt.site)**  
 [Source code](https://github.com/SaraFahmida/haul-e)
 
 A team prototype combining meal planning, inventory tracking, grocery calculations, structured AI suggestions and user-confirmed updates. Technologies in the project: React, TypeScript, Express and Gemini.
 
 ### Interview Universe · AI CV tailoring
-**[Open the browser demo](https://interview-universe-shara.convivialfoxglove2.chatgpt.site)**  
+**[Team demo (access may be required)](https://interview-universe-shara.convivialfoxglove2.chatgpt.site)**  
 [Source code](https://github.com/SaraFahmida/interview-universe)
 
 A team application exploring résumé extraction, role matching, CV tailoring and structured interview practice. Technologies in the project: Python, Streamlit and OpenRouter.
